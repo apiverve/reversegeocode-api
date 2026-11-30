@@ -1,7 +1,7 @@
 Reverse Geocode API
 ============
 
-Reverse Geocode converts latitude and longitude coordinates into US, Canada and Australia location details. Pass geographic coordinates to retrieve the corresponding city, state, postal code, country code, time zone and US county. Paid plans can add the point's geohash, plus code and degrees-minutes-seconds notation.
+Reverse Geocode converts latitude and longitude coordinates into location details anywhere in the world. Pass coordinates to get the city, state or region, postal code, country code and time zone, plus the US county or the second-level division elsewhere. Paid plans add the matched location's coordinates and distance, the nearest cities, and the point's geohash, plus code and degrees-minutes-seconds notation.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.ReverseGeocode.svg)](https://www.nuget.org/packages/APIVerve.API.ReverseGeocode)
