@@ -1,6 +1,6 @@
 # [Reverse Geocode API](https://apiverve.com/marketplace/reversegeocode?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Reverse Geocode converts latitude and longitude coordinates into US, Canada and Australia location details. Pass geographic coordinates to retrieve the corresponding city, state, postal code, country code, time zone and US county. Paid plans can add the point&#x27;s geohash, plus code and degrees-minutes-seconds notation.
+Reverse Geocode converts latitude and longitude coordinates into location details anywhere in the world. Pass coordinates to get the city, state or region, postal code, country code and time zone, plus the US county or the second-level division elsewhere. Paid plans add the matched location&#x27;s coordinates and distance, the nearest cities, and the point&#x27;s geohash, plus code and degrees-minutes-seconds notation.
 
 The Reverse Geocode API provides a simple, reliable way to integrate reverse geocode functionality into your applications. Built for developers who need production-ready reverse geocode capabilities without the complexity of building from scratch.
 

@@ -2,11 +2,12 @@ openapi: 3.0.4
 info:
   title: Reverse Geocode
   description: >-
-    Reverse Geocode converts latitude and longitude coordinates into US, Canada
-    and Australia location details. Pass geographic coordinates to retrieve the
-    corresponding city, state, postal code, country code, time zone and US
-    county. Paid plans can add the point's geohash, plus code and
-    degrees-minutes-seconds notation.
+    Reverse Geocode converts latitude and longitude coordinates into location
+    details anywhere in the world. Pass coordinates to get the city, state or
+    region, postal code, country code and time zone, plus the US county or the
+    second-level division elsewhere. Paid plans add the matched location's
+    coordinates and distance, the nearest cities, and the point's geohash, plus
+    code and degrees-minutes-seconds notation.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -23,8 +24,9 @@ paths:
     get:
       summary: Reverse Geocode
       description: >-
-        Get the location of a set of coordinates, Only supports USA, Canada and
-        Australia Coordinates
+        Get the location of a set of coordinates anywhere in the world: city,
+        state or region, postal code, country code, time zone and county or
+        second-level division
       operationId: reversegeocode
       parameters:
         - name: lat
